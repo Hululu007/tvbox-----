@@ -1,5 +1,5 @@
 {
-    "spider": "./jar/1.png;md5;6a396033ae45efee57ba789f91d7123e",
+    "spider": "./jar/1.jpg;md5;26460a180c6115340bb009cbbe69ac3d",
     "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
     "wallpaper": "https://深色壁纸.xxooo.cf/",
     "logo": "./img/17.gif",
@@ -37,6 +37,10 @@
             },
             "ext": {
                 "categories": [
+                    {
+                        "name": "肥猫本地包",
+                        "url": "https://pan.quark.cn/s/3b4132a01b9e"
+                    },
                     {
                         "name": "Fongmi影视",
                         "url": "https://pan.quark.cn/s/7129866d8655"
@@ -78,9 +82,10 @@
             "type": 3,
             "api": "csp_Duopan",
             "filterable": 1,
+            "timeout": 30,
             "ext": {
                 "site_urls": [
-                    "http://shandian.blog/",
+                    "http://sd.sduc.site/",
                     "http://sd.sduc.site/"
                 ],
                 "threadinfo": {
@@ -272,7 +277,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://cz01.vip"
+            "ext": "https://www.4kcz.com"
         },
         {
             "key": "csp_SP360",
